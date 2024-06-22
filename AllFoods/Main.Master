@@ -1,0 +1,44 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Main.master.cs" Inherits="AllFoods.Main" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <title>All Foods</title>
+    <link href="CSS/GeneralStyle.css" rel="stylesheet" />
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="form1" runat="server">
+        <page_container>
+            <head_title>
+                <a href="Home.aspx" class="Head_Link">All Foods</a>
+            </head_title>
+            <head_nav>
+                <asp:Literal ID="LeftHeadLinks" runat="server" Text=""></asp:Literal>
+                <asp:Literal ID="RightHeadLinks" runat="server" Text=""></asp:Literal>
+            </head_nav>
+
+            <content_container>
+                <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+                </asp:ContentPlaceHolder>
+            </content_container>
+
+            <footer_container>
+                <div id="Footer-text">
+                    All rights reserved for their respective owners including myself.
+                <br />
+                    This is a school web project therefor rights hold little to no value here.
+                </div>
+                <hr id="border-color" />
+                <div class="Footer-links-container">
+                    <div><a href="TermsOfService.aspx" class="Footer-link">Terms of Service</a></div>
+                    <div><a href="PrivacyPolicy.aspx" class="Footer-link">Privacy Policy</a></div>
+                    <div><a href="ContactUs.aspx" class="Footer-link">Contact Us</a></div>
+                </div>
+            </footer_container>
+        </page_container>
+    </form>
+</body>
+</html>
